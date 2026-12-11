@@ -49,10 +49,13 @@ Fonts (Barlow, Barlow Condensed) are bundled through Fontsource.
 - **Quote:** one short line by the champion under the crown (`quote.text`), with where it comes
   from in `quote.source` (shown on hover). Most come from books, magazines and interviews; a
   few are only widely attributed or uncited on Wikiquote (Tal, Euwe, Carlsen, Karpov), and the
-  source says so. Khalifman has none yet.
-- **Signature:** `signature.png` when it exists; until then the name in a script font marks
+  source says so. - **Signature:** `signature.png` when it exists; until then the name in a script font marks
   the spot.
-- **Back:** placeholder for now.
+- **Back:** country, crown and place in the line ("13th World Champion" or "FIDE World
+  Champion"), name, and four figures: titles, the years of the first and last title, peak Elo
+  and how many different rivals they beat in a title match (drawn defences, tournaments and
+  forfeits don't count). The squares at the bottom are every champion of the same line, this
+  one in gold.
 
 ### The 1993–2006 split
 
@@ -62,6 +65,19 @@ Kasimdzhanov and Topalov, who only held FIDE's title, have their own cards witho
 use the **Title** filter to show or hide them.
 
 ## Adding the images
+
+Drop the originals in `public/images/champions/<id>/` and run `npm run cutout`:
+
+- `source.jpg` (or `.png`, `.webp`): any photo of the champion. The script removes the
+  background, trims to the person and saves `photo.png` (900×1200, transparent).
+- `signature-source.svg` (or `.png`, `.jpg`): a signature in dark ink on a light background.
+  It becomes `signature.png` with the paper made transparent.
+
+The background model comes inside `@imgly/background-removal-node`, so it runs offline.
+`npm run cutout -- carlsen kasparov` does only those ids. Keep the source and credit line of
+each photo (author and licence) in `public/images/champions/CREDITS.md`.
+
+### By hand
 
 Photos and signatures go in `public/images/champions/<id>/`, where `<id>` is the key in
 `src/data/champions.json`:

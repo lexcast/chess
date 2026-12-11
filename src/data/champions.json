@@ -681,7 +681,11 @@
         "line": "FIDE",
         "venue": "Las Vegas"
       }
-    ]
+    ],
+    "quote": {
+      "text": "I think you shouldn't give up the title without a fight.",
+      "source": "Sport Express interview, via chess24 (2023)"
+    }
   },
   "ponomariov": {
     "first": "Ruslan",

@@ -31,6 +31,20 @@ export const firstYear = (champion) => champion.titles[0].year;
 
 export const titleCount = (champion) => champion.titles.length;
 
+/** Different players beaten in a match for the title: no tournaments, forfeits or drawn defences. */
+export const rivalsBeaten = (champion) =>
+  new Set(
+    champion.titles
+      .filter((t) => !t.tournament && !t.forfeit && !t.drawn)
+      .map((t) => t.vs),
+  ).size;
+
+/** The champions of the same line (lineal or FIDE), in the order they first won. */
+export const lineOf = (champion, list) =>
+  list
+    .filter((c) => lineage(c) === lineage(champion))
+    .sort((a, b) => firstYear(a) - firstYear(b));
+
 /** "1st", "2nd", "3rd", "11th", "19th". */
 export const ordinal = (n) => {
   const tens = n % 100;

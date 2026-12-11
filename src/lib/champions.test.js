@@ -4,8 +4,10 @@ import {
   filterChampions,
   fullName,
   lineage,
+  lineOf,
   normalize,
   ordinal,
+  rivalsBeaten,
   seeded,
   shortName,
   sortChampions,
@@ -175,5 +177,29 @@ describe("helpers", () => {
     expect([b(), b(), b()]).toEqual(first);
     expect(c()).not.toBe(first[0]);
     expect(first.every((n) => n >= 0 && n < 1)).toBe(true);
+  });
+
+  it("counts the different rivals beaten in title matches", () => {
+    const lasker = {
+      titles: [
+        { vs: "Steinitz" },
+        { vs: "Steinitz" },
+        { vs: "Schlechter", drawn: true },
+        { vs: "Tournament", tournament: true },
+        { vs: "Fischer", forfeit: true },
+        { vs: "Janowski" },
+      ],
+    };
+    expect(rivalsBeaten(lasker)).toBe(2);
+  });
+
+  it("lists the champions of the same line in the order they first won", () => {
+    const list = [
+      { id: "b", number: 2, titles: [{ year: 1900 }] },
+      { id: "f", titles: [{ year: 1999 }] },
+      { id: "a", number: 1, titles: [{ year: 1886 }] },
+    ];
+    expect(lineOf(list[0], list).map((c) => c.id)).toEqual(["a", "b"]);
+    expect(lineOf(list[1], list).map((c) => c.id)).toEqual(["f"]);
   });
 });
