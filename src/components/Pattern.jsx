@@ -5,6 +5,8 @@ import { luminance, mix } from "../lib/color";
 // The card is drawn on a 300×400 box.
 const W = 300;
 const H = 400;
+// The chessboard fills the corner below the line y = x + BOARD, clear of the gold frame.
+const BOARD = 308;
 
 /** A diagonal band between two parallel lines: "down" runs ↘, "up" runs ↗. */
 const band = (direction, offset, width) => {
@@ -100,18 +102,18 @@ const Pattern = ({ id, palette }) => {
           <polygon points={`0,${H * 0.75} ${W},${H * 0.5} ${W},${H} 0,${H}`} />
         </clipPath>
         <clipPath id={clipBoard}>
-          <polygon points={`0,${H - 130} 130,${H} 0,${H}`} />
+          <polygon points={`0,${BOARD} ${H - BOARD},${H} 0,${H}`} />
         </clipPath>
         <pattern
           id={checks}
-          width="44"
-          height="44"
+          width="32"
+          height="32"
           patternUnits="userSpaceOnUse"
           patternTransform="rotate(45)"
         >
-          <rect width="44" height="44" fill={light} />
-          <rect width="22" height="22" fill={dark} />
-          <rect x="22" y="22" width="22" height="22" fill={dark} />
+          <rect width="32" height="32" fill={light} />
+          <rect width="16" height="16" fill={dark} />
+          <rect x="16" y="16" width="16" height="16" fill={dark} />
         </pattern>
         <linearGradient id={shade} x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stopColor="#000000" stopOpacity="0.05" />
@@ -143,11 +145,10 @@ const Pattern = ({ id, palette }) => {
         fill={`url(#${checks})`}
         clipPath={`url(#${clipBoard})`}
       />
-      <polygon points={band("down", H - 130 - 24, 24)} fill={accent} />
+      <polygon points={band("down", BOARD - 24, 20)} fill={accent} />
       <polygon
-        points={band("down", H - 130 - 40, 6)}
-        fill={mix(accent, "#000000", 0.3)}
-        opacity="0.8"
+        points={band("down", BOARD - 4, 4)}
+        fill={mix(accent, "#000000", 0.45)}
       />
     </svg>
   );

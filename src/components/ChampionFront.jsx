@@ -79,7 +79,7 @@ const ChampionFront = ({ champion, country }) => {
         <Flag
           country={champion.country}
           title={country.name}
-          className="h-auto w-[3.9rem] shadow-md shadow-black/40"
+          className="h-auto w-[2.6rem] shadow-md shadow-black/40"
         />
         {lineal ? (
           <span
