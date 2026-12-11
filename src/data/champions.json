@@ -1,0 +1,289 @@
+{
+  "steinitz": {
+    "first": "Wilhelm",
+    "last": "Steinitz",
+    "country": "usa",
+    "number": 1,
+    "gm": false,
+    "elo": null,
+    "titles": [
+      { "year": 1886, "vs": "Zukertort", "vsFull": "Johannes Zukertort", "place": "New York, St. Louis, New Orleans" },
+      { "year": 1889, "vs": "Chigorin", "vsFull": "Mikhail Chigorin", "place": "Havana" },
+      { "year": 1891, "vs": "Gunsberg", "vsFull": "Isidor Gunsberg", "place": "New York" },
+      { "year": 1892, "vs": "Chigorin", "vsFull": "Mikhail Chigorin", "place": "Havana" }
+    ]
+  },
+  "lasker": {
+    "first": "Emanuel",
+    "last": "Lasker",
+    "country": "german_empire",
+    "number": 2,
+    "gm": false,
+    "elo": null,
+    "titles": [
+      { "year": 1894, "vs": "Steinitz", "vsFull": "Wilhelm Steinitz", "place": "New York, Philadelphia, Montreal" },
+      { "year": 1897, "vs": "Steinitz", "vsFull": "Wilhelm Steinitz", "place": "Moscow" },
+      { "year": 1907, "vs": "Marshall", "vsFull": "Frank Marshall", "place": "United States" },
+      { "year": 1908, "vs": "Tarrasch", "vsFull": "Siegbert Tarrasch", "place": "Düsseldorf, Munich" },
+      { "year": 1910, "vs": "Schlechter", "vsFull": "Carl Schlechter", "place": "Vienna, Berlin", "drawn": true },
+      { "year": 1910, "vs": "Janowski", "vsFull": "Dawid Janowski", "place": "Berlin" }
+    ]
+  },
+  "capablanca": {
+    "first": "José Raúl",
+    "last": "Capablanca",
+    "country": "cuba",
+    "number": 3,
+    "gm": false,
+    "elo": null,
+    "titles": [
+      { "year": 1921, "vs": "Lasker", "vsFull": "Emanuel Lasker", "place": "Havana" }
+    ]
+  },
+  "alekhine": {
+    "first": "Alexander",
+    "last": "Alekhine",
+    "country": "france",
+    "number": 4,
+    "gm": false,
+    "elo": null,
+    "titles": [
+      { "year": 1927, "vs": "Capablanca", "vsFull": "José Raúl Capablanca", "place": "Buenos Aires" },
+      { "year": 1929, "vs": "Bogoljubov", "vsFull": "Efim Bogoljubov", "place": "Germany, Netherlands" },
+      { "year": 1934, "vs": "Bogoljubov", "vsFull": "Efim Bogoljubov", "place": "Germany" },
+      { "year": 1937, "vs": "Euwe", "vsFull": "Max Euwe", "place": "Netherlands" }
+    ]
+  },
+  "euwe": {
+    "first": "Max",
+    "last": "Euwe",
+    "country": "netherlands",
+    "number": 5,
+    "gm": true,
+    "elo": null,
+    "titles": [
+      { "year": 1935, "vs": "Alekhine", "vsFull": "Alexander Alekhine", "place": "Netherlands" }
+    ]
+  },
+  "botvinnik": {
+    "first": "Mikhail",
+    "last": "Botvinnik",
+    "country": "ussr",
+    "number": 6,
+    "gm": true,
+    "elo": 2630,
+    "titles": [
+      { "year": 1948, "tournament": true, "vs": "Match-tournament", "vsFull": "Smyslov, Keres, Reshevsky and Euwe", "place": "The Hague, Moscow" },
+      { "year": 1951, "vs": "Bronstein", "vsFull": "David Bronstein", "place": "Moscow", "drawn": true },
+      { "year": 1954, "vs": "Smyslov", "vsFull": "Vasily Smyslov", "place": "Moscow", "drawn": true },
+      { "year": 1958, "vs": "Smyslov", "vsFull": "Vasily Smyslov", "place": "Moscow" },
+      { "year": 1961, "vs": "Tal", "vsFull": "Mikhail Tal", "place": "Moscow" }
+    ]
+  },
+  "smyslov": {
+    "first": "Vasily",
+    "last": "Smyslov",
+    "country": "ussr",
+    "number": 7,
+    "gm": true,
+    "elo": 2620,
+    "titles": [
+      { "year": 1957, "vs": "Botvinnik", "vsFull": "Mikhail Botvinnik", "place": "Moscow" }
+    ]
+  },
+  "tal": {
+    "first": "Mikhail",
+    "last": "Tal",
+    "country": "ussr",
+    "number": 8,
+    "gm": true,
+    "elo": 2705,
+    "titles": [
+      { "year": 1960, "vs": "Botvinnik", "vsFull": "Mikhail Botvinnik", "place": "Moscow" }
+    ]
+  },
+  "petrosian": {
+    "first": "Tigran",
+    "last": "Petrosian",
+    "country": "ussr",
+    "number": 9,
+    "gm": true,
+    "elo": 2645,
+    "titles": [
+      { "year": 1963, "vs": "Botvinnik", "vsFull": "Mikhail Botvinnik", "place": "Moscow" },
+      { "year": 1966, "vs": "Spassky", "vsFull": "Boris Spassky", "place": "Moscow" }
+    ]
+  },
+  "spassky": {
+    "first": "Boris",
+    "last": "Spassky",
+    "country": "ussr",
+    "number": 10,
+    "gm": true,
+    "elo": 2690,
+    "titles": [
+      { "year": 1969, "vs": "Petrosian", "vsFull": "Tigran Petrosian", "place": "Moscow" }
+    ]
+  },
+  "fischer": {
+    "first": "Bobby",
+    "last": "Fischer",
+    "country": "usa",
+    "number": 11,
+    "gm": true,
+    "elo": 2785,
+    "titles": [
+      { "year": 1972, "vs": "Spassky", "vsFull": "Boris Spassky", "place": "Reykjavík" }
+    ]
+  },
+  "karpov": {
+    "first": "Anatoly",
+    "last": "Karpov",
+    "country": "ussr",
+    "number": 12,
+    "gm": true,
+    "elo": 2780,
+    "titles": [
+      { "year": 1975, "vs": "Fischer", "vsFull": "Bobby Fischer", "place": "Title by forfeit", "forfeit": true },
+      { "year": 1978, "vs": "Korchnoi", "vsFull": "Viktor Korchnoi", "place": "Baguio" },
+      { "year": 1981, "vs": "Korchnoi", "vsFull": "Viktor Korchnoi", "place": "Merano" },
+      { "year": 1993, "vs": "Timman", "vsFull": "Jan Timman", "place": "Netherlands, Jakarta", "line": "FIDE" },
+      { "year": 1996, "vs": "Kamsky", "vsFull": "Gata Kamsky", "place": "Elista", "line": "FIDE" },
+      { "year": 1998, "vs": "Anand", "vsFull": "Viswanathan Anand", "place": "Groningen, Lausanne", "line": "FIDE" }
+    ]
+  },
+  "kasparov": {
+    "first": "Garry",
+    "last": "Kasparov",
+    "country": "ussr",
+    "number": 13,
+    "gm": true,
+    "elo": 2851,
+    "titles": [
+      { "year": 1985, "vs": "Karpov", "vsFull": "Anatoly Karpov", "place": "Moscow" },
+      { "year": 1986, "vs": "Karpov", "vsFull": "Anatoly Karpov", "place": "London, Leningrad" },
+      { "year": 1987, "vs": "Karpov", "vsFull": "Anatoly Karpov", "place": "Seville" },
+      { "year": 1990, "vs": "Karpov", "vsFull": "Anatoly Karpov", "place": "New York, Lyon" },
+      { "year": 1993, "vs": "Short", "vsFull": "Nigel Short", "place": "London", "line": "PCA" },
+      { "year": 1995, "vs": "Anand", "vsFull": "Viswanathan Anand", "place": "New York", "line": "PCA" }
+    ]
+  },
+  "kramnik": {
+    "first": "Vladimir",
+    "last": "Kramnik",
+    "country": "russia",
+    "number": 14,
+    "gm": true,
+    "elo": 2817,
+    "titles": [
+      { "year": 2000, "vs": "Kasparov", "vsFull": "Garry Kasparov", "place": "London", "line": "Classical" },
+      { "year": 2004, "vs": "Leko", "vsFull": "Péter Lékó", "place": "Brissago", "line": "Classical", "drawn": true },
+      { "year": 2006, "vs": "Topalov", "vsFull": "Veselin Topalov", "place": "Elista (reunification)" }
+    ]
+  },
+  "anand": {
+    "first": "Viswanathan",
+    "last": "Anand",
+    "country": "india",
+    "number": 15,
+    "gm": true,
+    "elo": 2817,
+    "titles": [
+      { "year": 2000, "vs": "Shirov", "vsFull": "Alexei Shirov", "place": "New Delhi, Tehran", "line": "FIDE" },
+      { "year": 2007, "tournament": true, "vs": "Tournament", "vsFull": "Kramnik, Gelfand and five others", "place": "Mexico City" },
+      { "year": 2008, "vs": "Kramnik", "vsFull": "Vladimir Kramnik", "place": "Bonn" },
+      { "year": 2010, "vs": "Topalov", "vsFull": "Veselin Topalov", "place": "Sofia" },
+      { "year": 2012, "vs": "Gelfand", "vsFull": "Boris Gelfand", "place": "Moscow" }
+    ]
+  },
+  "carlsen": {
+    "first": "Magnus",
+    "last": "Carlsen",
+    "country": "norway",
+    "number": 16,
+    "gm": true,
+    "elo": 2882,
+    "titles": [
+      { "year": 2013, "vs": "Anand", "vsFull": "Viswanathan Anand", "place": "Chennai" },
+      { "year": 2014, "vs": "Anand", "vsFull": "Viswanathan Anand", "place": "Sochi" },
+      { "year": 2016, "vs": "Karjakin", "vsFull": "Sergey Karjakin", "place": "New York" },
+      { "year": 2018, "vs": "Caruana", "vsFull": "Fabiano Caruana", "place": "London" },
+      { "year": 2021, "vs": "Nepomniachtchi", "vsFull": "Ian Nepomniachtchi", "place": "Dubai" }
+    ]
+  },
+  "ding": {
+    "first": "",
+    "last": "Ding Liren",
+    "short": "Ding",
+    "country": "china",
+    "number": 17,
+    "gm": true,
+    "elo": 2816,
+    "titles": [
+      { "year": 2023, "vs": "Nepomniachtchi", "vsFull": "Ian Nepomniachtchi", "place": "Astana" }
+    ]
+  },
+  "gukesh": {
+    "first": "Dommaraju",
+    "last": "Gukesh",
+    "name": "Gukesh Dommaraju",
+    "country": "india",
+    "number": 18,
+    "gm": true,
+    "elo": 2794,
+    "titles": [
+      { "year": 2024, "vs": "Ding", "vsFull": "Ding Liren", "place": "Singapore" }
+    ]
+  },
+  "sindarov": {
+    "first": "Javokhir",
+    "last": "Sindarov",
+    "country": "uzbekistan",
+    "number": 19,
+    "gm": true,
+    "elo": 2777,
+    "titles": [
+      { "year": 2026, "vs": "Gukesh", "vsFull": "Gukesh Dommaraju", "place": "Geneva" }
+    ]
+  },
+  "khalifman": {
+    "first": "Alexander",
+    "last": "Khalifman",
+    "country": "russia",
+    "gm": true,
+    "elo": 2702,
+    "titles": [
+      { "year": 1999, "vs": "Akopian", "vsFull": "Vladimir Akopian", "place": "Las Vegas", "line": "FIDE" }
+    ]
+  },
+  "ponomariov": {
+    "first": "Ruslan",
+    "last": "Ponomariov",
+    "country": "ukraine",
+    "gm": true,
+    "elo": 2764,
+    "titles": [
+      { "year": 2002, "vs": "Ivanchuk", "vsFull": "Vasyl Ivanchuk", "place": "Moscow", "line": "FIDE" }
+    ]
+  },
+  "kasimdzhanov": {
+    "first": "Rustam",
+    "last": "Kasimdzhanov",
+    "country": "uzbekistan",
+    "gm": true,
+    "elo": 2715,
+    "titles": [
+      { "year": 2004, "vs": "Adams", "vsFull": "Michael Adams", "place": "Tripoli", "line": "FIDE" }
+    ]
+  },
+  "topalov": {
+    "first": "Veselin",
+    "last": "Topalov",
+    "country": "bulgaria",
+    "gm": true,
+    "elo": 2816,
+    "titles": [
+      { "year": 2005, "tournament": true, "vs": "Tournament", "vsFull": "Anand, Svidler and five others", "place": "San Luis", "line": "FIDE" }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "usa": { "name": "United States", "base": "#0E1C38", "colors": ["#B22234", "#3C3B6E", "#D9D2C3"] },
+  "german_empire": { "name": "German Empire", "base": "#141414", "colors": ["#C8102E", "#D9D2C3", "#3B3B3B"] },
+  "cuba": { "name": "Cuba", "base": "#0B2452", "colors": ["#CF142B", "#1F4FA0", "#D9D2C3"] },
+  "france": { "name": "France", "base": "#0D2654", "colors": ["#CE1126", "#1D4FA3", "#D9D2C3"] },
+  "netherlands": { "name": "Netherlands", "base": "#132A55", "colors": ["#AE1C28", "#21468B", "#D9D2C3"] },
+  "ussr": { "name": "Soviet Union", "base": "#4A0808", "colors": ["#CC0000", "#8B0A0A", "#E3B21B"] },
+  "russia": { "name": "Russia", "base": "#10204F", "colors": ["#D52B1E", "#0039A6", "#D9D2C3"] },
+  "india": { "name": "India", "base": "#0C2B22", "colors": ["#F28C28", "#138808", "#1C2A80"] },
+  "norway": { "name": "Norway", "base": "#0F1E42", "colors": ["#BA0C2F", "#8A0A22", "#24376B"] },
+  "china": { "name": "China", "base": "#4D0909", "colors": ["#DE2910", "#E8B800", "#99160C"] },
+  "uzbekistan": { "name": "Uzbekistan", "base": "#0A3444", "colors": ["#0099B5", "#1EB53A", "#CE1126"] },
+  "ukraine": { "name": "Ukraine", "base": "#0A2A57", "colors": ["#0057B7", "#F2C200", "#2A6FD6"] },
+  "bulgaria": { "name": "Bulgaria", "base": "#0C3326", "colors": ["#00966E", "#D62612", "#D9D2C3"] }
+}

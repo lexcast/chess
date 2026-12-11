@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-condensed:
+    "Barlow Condensed", "Arial Narrow", ui-sans-serif, sans-serif;
+
+  --color-brass: #a8742a;
+  --color-gold: #e8c46f;
+}
+
+@layer base {
+  html {
+    @apply bg-stone-100 text-stone-900 antialiased;
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    @apply min-h-screen font-sans;
+    background-image:
+      radial-gradient(
+        60rem 30rem at 100% -10%,
+        rgb(168 116 42 / 0.14),
+        transparent 70%
+      ),
+      radial-gradient(
+        40rem 24rem at -10% 0%,
+        var(--color-stone-200),
+        transparent 70%
+      );
+    background-repeat: no-repeat;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brass;
+  }
+}
+
+@utility scrollbar-hide {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Playing surface: a dark board with large faint squares. */
+@utility board {
+  background-color: #1d1a17;
+  background-image:
+    conic-gradient(
+      rgb(255 255 255 / 0.035) 0 25%,
+      transparent 0 50%,
+      rgb(255 255 255 / 0.035) 0 75%,
+      transparent 0
+    ),
+    radial-gradient(80% 60% at 50% 0%, rgb(232 196 111 / 0.08), transparent);
+  background-size:
+    96px 96px,
+    100% 100%;
+}
+
+@utility checkered {
+  background-image: conic-gradient(
+    #f4eedf 0 25%,
+    #1d1a17 0 50%,
+    #f4eedf 0 75%,
+    #1d1a17 0
+  );
+  background-size: 12px 12px;
+}
+
+@utility text-shadow-strong {
+  text-shadow:
+    0 1px 2px rgb(0 0 0 / 0.7),
+    0 0 12px rgb(0 0 0 / 0.45);
+}
+
+@utility signature-ink {
+  filter: grayscale(100%) contrast(0) brightness(2)
+    drop-shadow(1px 1px 1px black);
+}
+
+/* Glare layer injected by vanilla-tilt; keep it inside the rounded card. */
+.js-tilt-glare {
+  @apply rounded-xl;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0.01ms !important;
+    animation: none !important;
+  }
+}
