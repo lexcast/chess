@@ -35,7 +35,11 @@
         "place": "Havana",
         "venue": "Havana"
       }
-    ]
+    ],
+    "quote": {
+      "text": "It was Paul Morphy and his exploits that first induced me to enter chess life.",
+      "source": "International Chess Magazine, May 1886"
+    }
   },
   "lasker": {
     "first": "Emanuel",
@@ -109,7 +113,11 @@
         "place": "Havana",
         "venue": "Havana"
       }
-    ]
+    ],
+    "quote": {
+      "text": "You will have to lose hundreds of games before becoming a good player.",
+      "source": "A Primer of Chess (1935)"
+    }
   },
   "alekhine": {
     "first": "Alexander",
@@ -168,7 +176,11 @@
         "place": "Netherlands",
         "venue": "Netherlands"
       }
-    ]
+    ],
+    "quote": {
+      "text": "I honestly feel very humble when I study Capablanca's games.",
+      "source": "Wikiquote (uncited)"
+    }
   },
   "botvinnik": {
     "first": "Mikhail",
@@ -216,7 +228,11 @@
         "place": "Moscow",
         "venue": "Moscow"
       }
-    ]
+    ],
+    "quote": {
+      "text": "I forecast an unprecedented period of popularity for the game.",
+      "source": "CHESS, October 1968"
+    }
   },
   "smyslov": {
     "first": "Vasily",
@@ -233,7 +249,11 @@
         "place": "Moscow",
         "venue": "Moscow"
       }
-    ]
+    ],
+    "quote": {
+      "text": "In chess I am also a staunch supporter of classical clarity of thought.",
+      "source": "125 Selected Games (1983)"
+    }
   },
   "tal": {
     "first": "Mikhail",
@@ -250,7 +270,11 @@
         "place": "Moscow",
         "venue": "Moscow"
       }
-    ]
+    ],
+    "quote": {
+      "text": "You must take your opponent into a deep, dark forest where 2+2=5, and the path leading out is only wide enough for one.",
+      "source": "Widely attributed, no known original source"
+    }
   },
   "petrosian": {
     "first": "Tigran",
@@ -274,7 +298,11 @@
         "place": "Moscow",
         "venue": "Moscow"
       }
-    ]
+    ],
+    "quote": {
+      "text": "I have a weakness for any piece in excess of my opponent's numbers – from pawn to queen.",
+      "source": "Quoted in Vasiliev, Tigran Petrosian: His Life and Games (1974)"
+    }
   },
   "spassky": {
     "first": "Boris",
@@ -291,7 +319,11 @@
         "place": "Moscow",
         "venue": "Moscow"
       }
-    ]
+    ],
+    "quote": {
+      "text": "Personally, I think the best chessplayer of all time was Capablanca.",
+      "source": "Chess Life, April 1983"
+    }
   },
   "fischer": {
     "first": "Bobby",
@@ -463,7 +495,11 @@
         "place": "Elista (reunification)",
         "venue": "Elista"
       }
-    ]
+    ],
+    "quote": {
+      "text": "You can lose, but so what?",
+      "source": "Chess.com interview (2022)"
+    }
   },
   "anand": {
     "first": "Viswanathan",
@@ -510,7 +546,11 @@
         "place": "Moscow",
         "venue": "Moscow"
       }
-    ]
+    ],
+    "quote": {
+      "text": "At the moment I would say chess is richer than ever before.",
+      "source": "India Today Conclave, via chess24 (2015)"
+    }
   },
   "carlsen": {
     "first": "Magnus",
@@ -577,7 +617,11 @@
         "place": "Astana",
         "venue": "Astana"
       }
-    ]
+    ],
+    "quote": {
+      "text": "The moment Ian resigned, the game was a very emotional moment, I cannot control my feelings.",
+      "source": "Press conference, Astana (2023)"
+    }
   },
   "gukesh": {
     "first": "Dommaraju",
@@ -595,7 +639,11 @@
         "place": "Singapore",
         "venue": "Singapore"
       }
-    ]
+    ],
+    "quote": {
+      "text": "I am just living my dream.",
+      "source": "After winning the title, Singapore (2024)"
+    }
   },
   "sindarov": {
     "first": "Javokhir",
@@ -612,7 +660,11 @@
         "place": "Geneva",
         "venue": "Geneva"
       }
-    ]
+    ],
+    "quote": {
+      "text": "Today was the best day of my life.",
+      "source": "After game 12, on his birthday, Geneva (2026)"
+    }
   },
   "khalifman": {
     "first": "Alexander",
@@ -646,7 +698,11 @@
         "line": "FIDE",
         "venue": "Moscow"
       }
-    ]
+    ],
+    "quote": {
+      "text": "Probably I became world champion too early.",
+      "source": "ChessBase interview (2008)"
+    }
   },
   "kasimdzhanov": {
     "first": "Rustam",
@@ -663,7 +719,11 @@
         "line": "FIDE",
         "venue": "Tripoli"
       }
-    ]
+    ],
+    "quote": {
+      "text": "At the end, the pressure will be very high and he who deals best with it will probably prevail.",
+      "source": "ChessBase interview (2005)"
+    }
   },
   "topalov": {
     "first": "Veselin",
@@ -681,6 +741,10 @@
         "line": "FIDE",
         "venue": "San Luis"
       }
-    ]
+    ],
+    "quote": {
+      "text": "If you are not showing that you are the strongest, then it is not worth it.",
+      "source": "Deccan Herald interview, San Luis (2005)"
+    }
   }
 }

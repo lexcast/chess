@@ -44,7 +44,14 @@ Fonts (Barlow, Barlow Condensed) are bundled through Fontsource.
 - **Titles:** one line per world championship won, defences included. `=` marks a drawn match
   where the champion kept the title (1910, 1951, 1954, 2004), `(ff)` Karpov's 1975 title by
   Fischer's forfeit, and `FIDE`, `PCA` or `CL` (Classical) the titles of the 1993–2006 split.
-  Hover a line for the rival's full name and the city.
+  Each line ends with the venue (`venue` in the data; `place` keeps the full list of cities).
+  Hover a line for the rival's full name and every city.
+- **Quote:** one short line by the champion under the crown (`quote.text`), with where it comes
+  from in `quote.source` (shown on hover). Most come from books, magazines and interviews; a
+  few are only widely attributed or uncited on Wikiquote (Tal, Euwe, Carlsen, Karpov), and the
+  source says so. Khalifman has none yet.
+- **Signature:** `signature.png` when it exists; until then the name in a script font marks
+  the spot.
 - **Back:** placeholder for now.
 
 ### The 1993–2006 split
