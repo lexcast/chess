@@ -16,9 +16,21 @@ const lastSize = (last) =>
       ? "text-[1.75rem]"
       : "text-[2.1rem]";
 
-const Signature = ({ id }) => {
+// Until signature.png exists, the name is set in a script face so the layout shows where it goes.
+const Signature = ({ id, name }) => {
   const [missing, setMissing] = useState(false);
-  if (missing) return null;
+  const place = "absolute right-[7%] bottom-[2%] h-[9%] max-w-[55%]";
+
+  if (missing)
+    return (
+      <span
+        aria-hidden="true"
+        title="Signature placeholder"
+        className={`${place} flex items-center font-script ${name.length > 16 ? "text-[1.1rem]" : "text-[1.35rem]"} whitespace-nowrap text-[#F4EEDF]/80`}
+      >
+        {name}
+      </span>
+    );
 
   return (
     <img
@@ -26,10 +38,19 @@ const Signature = ({ id }) => {
       alt=""
       loading="lazy"
       onError={() => setMissing(true)}
-      className="signature-ink absolute right-[7%] bottom-[2.5%] h-[9%] max-w-[55%] object-contain"
+      className={`signature-ink ${place} object-contain`}
     />
   );
 };
+
+const Quote = ({ quote }) => (
+  <figure
+    title={quote.source}
+    className="text-shadow-strong absolute top-[24%] right-[7%] max-w-[44%] text-right font-sans text-[0.62rem] leading-snug text-white/90 italic"
+  >
+    <blockquote>“{quote.text}”</blockquote>
+  </figure>
+);
 
 const TitleLine = ({ title }) => {
   const detail = title.tournament
@@ -42,21 +63,21 @@ const TitleLine = ({ title }) => {
   ].filter(Boolean);
 
   return (
-    <li
-      title={[detail, ...notes].join(" · ")}
-      className="flex items-baseline justify-end gap-1.5 leading-[1.15]"
-    >
+    <li title={[detail, ...notes].join(" · ")} className="contents">
       <span className="font-semibold text-gold">{title.year}</span>
-      <span className="truncate">
+      <span className="flex items-baseline gap-1 whitespace-nowrap">
         {title.tournament ? title.vs : `vs ${title.vs}`}
-        {title.drawn && <span className="text-white/60"> =</span>}
-        {title.forfeit && <span className="text-white/60"> (ff)</span>}
+        {title.drawn && <span className="text-white/60">=</span>}
+        {title.forfeit && <span className="text-white/60">(ff)</span>}
+        {title.line && (
+          <span className="self-center rounded-sm bg-white/15 px-0.5 text-[0.5rem] leading-tight font-semibold tracking-wide">
+            {title.line === "Classical" ? "CL" : title.line}
+          </span>
+        )}
       </span>
-      {title.line && (
-        <span className="rounded-sm bg-white/15 px-0.5 text-[0.55rem] leading-tight font-semibold tracking-wide">
-          {title.line === "Classical" ? "CL" : title.line}
-        </span>
-      )}
+      <span className="text-[0.6rem] whitespace-nowrap text-white/65">
+        {title.venue}
+      </span>
     </li>
   );
 };
@@ -102,7 +123,7 @@ const ChampionFront = ({ champion, country }) => {
         )}
       </div>
 
-      <div className="text-shadow-strong absolute right-[7%] bottom-[12%] flex max-w-[70%] flex-col items-end text-right">
+      <div className="text-shadow-strong absolute right-[7%] bottom-[12%] flex max-w-[86%] flex-col items-end text-right">
         <p className="flex items-baseline gap-1.5 text-[1.05rem] leading-none font-semibold tracking-wide uppercase">
           {champion.gm && (
             <span
@@ -131,7 +152,7 @@ const ChampionFront = ({ champion, country }) => {
         </p>
         <ol
           aria-label="World Championships"
-          className="mt-1.5 flex flex-col text-[0.78rem] font-medium"
+          className="mt-1.5 grid grid-cols-[auto_auto_auto] items-baseline gap-x-1.5 text-left text-[0.72rem] leading-[1.2] font-medium"
         >
           {champion.titles.map((title, i) => (
             <TitleLine key={i} title={title} />
@@ -139,7 +160,8 @@ const ChampionFront = ({ champion, country }) => {
         </ol>
       </div>
 
-      <Signature id={champion.id} />
+      {champion.quote && <Quote quote={champion.quote} />}
+      <Signature id={champion.id} name={name} />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 rounded-xl ring-1 ring-white/10 ring-inset"

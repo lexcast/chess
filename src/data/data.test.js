@@ -64,6 +64,21 @@ describe("champions.json", () => {
   });
 });
 
+describe("venues and quotes", () => {
+  it("gives every match a venue (forfeits aside) and every quote a source", () => {
+    expect(
+      each(champions, (id, c) => {
+        const errors = c.titles
+          .filter((t) => !t.forfeit && !t.venue)
+          .map((t) => `${id} ${t.year}: no venue`);
+        if (c.quote && !(c.quote.text && c.quote.source))
+          errors.push(`${id}: quote without text or source`);
+        return errors;
+      }),
+    ).toEqual([]);
+  });
+});
+
 describe("countries.json", () => {
   it("has a name, palette and drawn flag for every country", () => {
     expect(

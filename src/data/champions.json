@@ -7,10 +7,34 @@
     "gm": false,
     "elo": null,
     "titles": [
-      { "year": 1886, "vs": "Zukertort", "vsFull": "Johannes Zukertort", "place": "New York, St. Louis, New Orleans" },
-      { "year": 1889, "vs": "Chigorin", "vsFull": "Mikhail Chigorin", "place": "Havana" },
-      { "year": 1891, "vs": "Gunsberg", "vsFull": "Isidor Gunsberg", "place": "New York" },
-      { "year": 1892, "vs": "Chigorin", "vsFull": "Mikhail Chigorin", "place": "Havana" }
+      {
+        "year": 1886,
+        "vs": "Zukertort",
+        "vsFull": "Johannes Zukertort",
+        "place": "New York, St. Louis, New Orleans",
+        "venue": "USA"
+      },
+      {
+        "year": 1889,
+        "vs": "Chigorin",
+        "vsFull": "Mikhail Chigorin",
+        "place": "Havana",
+        "venue": "Havana"
+      },
+      {
+        "year": 1891,
+        "vs": "Gunsberg",
+        "vsFull": "Isidor Gunsberg",
+        "place": "New York",
+        "venue": "New York"
+      },
+      {
+        "year": 1892,
+        "vs": "Chigorin",
+        "vsFull": "Mikhail Chigorin",
+        "place": "Havana",
+        "venue": "Havana"
+      }
     ]
   },
   "lasker": {
@@ -21,13 +45,54 @@
     "gm": false,
     "elo": null,
     "titles": [
-      { "year": 1894, "vs": "Steinitz", "vsFull": "Wilhelm Steinitz", "place": "New York, Philadelphia, Montreal" },
-      { "year": 1897, "vs": "Steinitz", "vsFull": "Wilhelm Steinitz", "place": "Moscow" },
-      { "year": 1907, "vs": "Marshall", "vsFull": "Frank Marshall", "place": "United States" },
-      { "year": 1908, "vs": "Tarrasch", "vsFull": "Siegbert Tarrasch", "place": "Düsseldorf, Munich" },
-      { "year": 1910, "vs": "Schlechter", "vsFull": "Carl Schlechter", "place": "Vienna, Berlin", "drawn": true },
-      { "year": 1910, "vs": "Janowski", "vsFull": "Dawid Janowski", "place": "Berlin" }
-    ]
+      {
+        "year": 1894,
+        "vs": "Steinitz",
+        "vsFull": "Wilhelm Steinitz",
+        "place": "New York, Philadelphia, Montreal",
+        "venue": "USA/Canada"
+      },
+      {
+        "year": 1897,
+        "vs": "Steinitz",
+        "vsFull": "Wilhelm Steinitz",
+        "place": "Moscow",
+        "venue": "Moscow"
+      },
+      {
+        "year": 1907,
+        "vs": "Marshall",
+        "vsFull": "Frank Marshall",
+        "place": "United States",
+        "venue": "USA"
+      },
+      {
+        "year": 1908,
+        "vs": "Tarrasch",
+        "vsFull": "Siegbert Tarrasch",
+        "place": "Düsseldorf, Munich",
+        "venue": "Düsseldorf/Munich"
+      },
+      {
+        "year": 1910,
+        "vs": "Schlechter",
+        "vsFull": "Carl Schlechter",
+        "place": "Vienna, Berlin",
+        "drawn": true,
+        "venue": "Vienna/Berlin"
+      },
+      {
+        "year": 1910,
+        "vs": "Janowski",
+        "vsFull": "Dawid Janowski",
+        "place": "Berlin",
+        "venue": "Berlin"
+      }
+    ],
+    "quote": {
+      "text": "The hardest game to win is a won game.",
+      "source": "Lasker's Manual of Chess (1925)"
+    }
   },
   "capablanca": {
     "first": "José Raúl",
@@ -37,7 +102,13 @@
     "gm": false,
     "elo": null,
     "titles": [
-      { "year": 1921, "vs": "Lasker", "vsFull": "Emanuel Lasker", "place": "Havana" }
+      {
+        "year": 1921,
+        "vs": "Lasker",
+        "vsFull": "Emanuel Lasker",
+        "place": "Havana",
+        "venue": "Havana"
+      }
     ]
   },
   "alekhine": {
@@ -48,11 +119,39 @@
     "gm": false,
     "elo": null,
     "titles": [
-      { "year": 1927, "vs": "Capablanca", "vsFull": "José Raúl Capablanca", "place": "Buenos Aires" },
-      { "year": 1929, "vs": "Bogoljubov", "vsFull": "Efim Bogoljubov", "place": "Germany, Netherlands" },
-      { "year": 1934, "vs": "Bogoljubov", "vsFull": "Efim Bogoljubov", "place": "Germany" },
-      { "year": 1937, "vs": "Euwe", "vsFull": "Max Euwe", "place": "Netherlands" }
-    ]
+      {
+        "year": 1927,
+        "vs": "Capablanca",
+        "vsFull": "José Raúl Capablanca",
+        "place": "Buenos Aires",
+        "venue": "Buenos Aires"
+      },
+      {
+        "year": 1929,
+        "vs": "Bogoljubov",
+        "vsFull": "Efim Bogoljubov",
+        "place": "Germany, Netherlands",
+        "venue": "Germany/Neth."
+      },
+      {
+        "year": 1934,
+        "vs": "Bogoljubov",
+        "vsFull": "Efim Bogoljubov",
+        "place": "Germany",
+        "venue": "Germany"
+      },
+      {
+        "year": 1937,
+        "vs": "Euwe",
+        "vsFull": "Max Euwe",
+        "place": "Netherlands",
+        "venue": "Netherlands"
+      }
+    ],
+    "quote": {
+      "text": "Chess first of all teaches you to be objective.",
+      "source": "Quoted in Yudovich & Kotov, The Soviet School of Chess"
+    }
   },
   "euwe": {
     "first": "Max",
@@ -62,7 +161,13 @@
     "gm": true,
     "elo": null,
     "titles": [
-      { "year": 1935, "vs": "Alekhine", "vsFull": "Alexander Alekhine", "place": "Netherlands" }
+      {
+        "year": 1935,
+        "vs": "Alekhine",
+        "vsFull": "Alexander Alekhine",
+        "place": "Netherlands",
+        "venue": "Netherlands"
+      }
     ]
   },
   "botvinnik": {
@@ -73,11 +178,44 @@
     "gm": true,
     "elo": 2630,
     "titles": [
-      { "year": 1948, "tournament": true, "vs": "Match-tournament", "vsFull": "Smyslov, Keres, Reshevsky and Euwe", "place": "The Hague, Moscow" },
-      { "year": 1951, "vs": "Bronstein", "vsFull": "David Bronstein", "place": "Moscow", "drawn": true },
-      { "year": 1954, "vs": "Smyslov", "vsFull": "Vasily Smyslov", "place": "Moscow", "drawn": true },
-      { "year": 1958, "vs": "Smyslov", "vsFull": "Vasily Smyslov", "place": "Moscow" },
-      { "year": 1961, "vs": "Tal", "vsFull": "Mikhail Tal", "place": "Moscow" }
+      {
+        "year": 1948,
+        "tournament": true,
+        "vs": "Match-tournament",
+        "vsFull": "Smyslov, Keres, Reshevsky and Euwe",
+        "place": "The Hague, Moscow",
+        "venue": "The Hague/Moscow"
+      },
+      {
+        "year": 1951,
+        "vs": "Bronstein",
+        "vsFull": "David Bronstein",
+        "place": "Moscow",
+        "drawn": true,
+        "venue": "Moscow"
+      },
+      {
+        "year": 1954,
+        "vs": "Smyslov",
+        "vsFull": "Vasily Smyslov",
+        "place": "Moscow",
+        "drawn": true,
+        "venue": "Moscow"
+      },
+      {
+        "year": 1958,
+        "vs": "Smyslov",
+        "vsFull": "Vasily Smyslov",
+        "place": "Moscow",
+        "venue": "Moscow"
+      },
+      {
+        "year": 1961,
+        "vs": "Tal",
+        "vsFull": "Mikhail Tal",
+        "place": "Moscow",
+        "venue": "Moscow"
+      }
     ]
   },
   "smyslov": {
@@ -88,7 +226,13 @@
     "gm": true,
     "elo": 2620,
     "titles": [
-      { "year": 1957, "vs": "Botvinnik", "vsFull": "Mikhail Botvinnik", "place": "Moscow" }
+      {
+        "year": 1957,
+        "vs": "Botvinnik",
+        "vsFull": "Mikhail Botvinnik",
+        "place": "Moscow",
+        "venue": "Moscow"
+      }
     ]
   },
   "tal": {
@@ -99,7 +243,13 @@
     "gm": true,
     "elo": 2705,
     "titles": [
-      { "year": 1960, "vs": "Botvinnik", "vsFull": "Mikhail Botvinnik", "place": "Moscow" }
+      {
+        "year": 1960,
+        "vs": "Botvinnik",
+        "vsFull": "Mikhail Botvinnik",
+        "place": "Moscow",
+        "venue": "Moscow"
+      }
     ]
   },
   "petrosian": {
@@ -110,8 +260,20 @@
     "gm": true,
     "elo": 2645,
     "titles": [
-      { "year": 1963, "vs": "Botvinnik", "vsFull": "Mikhail Botvinnik", "place": "Moscow" },
-      { "year": 1966, "vs": "Spassky", "vsFull": "Boris Spassky", "place": "Moscow" }
+      {
+        "year": 1963,
+        "vs": "Botvinnik",
+        "vsFull": "Mikhail Botvinnik",
+        "place": "Moscow",
+        "venue": "Moscow"
+      },
+      {
+        "year": 1966,
+        "vs": "Spassky",
+        "vsFull": "Boris Spassky",
+        "place": "Moscow",
+        "venue": "Moscow"
+      }
     ]
   },
   "spassky": {
@@ -122,7 +284,13 @@
     "gm": true,
     "elo": 2690,
     "titles": [
-      { "year": 1969, "vs": "Petrosian", "vsFull": "Tigran Petrosian", "place": "Moscow" }
+      {
+        "year": 1969,
+        "vs": "Petrosian",
+        "vsFull": "Tigran Petrosian",
+        "place": "Moscow",
+        "venue": "Moscow"
+      }
     ]
   },
   "fischer": {
@@ -133,8 +301,18 @@
     "gm": true,
     "elo": 2785,
     "titles": [
-      { "year": 1972, "vs": "Spassky", "vsFull": "Boris Spassky", "place": "Reykjavík" }
-    ]
+      {
+        "year": 1972,
+        "vs": "Spassky",
+        "vsFull": "Boris Spassky",
+        "place": "Reykjavík",
+        "venue": "Reykjavík"
+      }
+    ],
+    "quote": {
+      "text": "I am the best player in the world, and I am here to prove it.",
+      "source": "Chess Digest Magazine, vol. 4 (1971)"
+    }
   },
   "karpov": {
     "first": "Anatoly",
@@ -144,13 +322,56 @@
     "gm": true,
     "elo": 2780,
     "titles": [
-      { "year": 1975, "vs": "Fischer", "vsFull": "Bobby Fischer", "place": "Title by forfeit", "forfeit": true },
-      { "year": 1978, "vs": "Korchnoi", "vsFull": "Viktor Korchnoi", "place": "Baguio" },
-      { "year": 1981, "vs": "Korchnoi", "vsFull": "Viktor Korchnoi", "place": "Merano" },
-      { "year": 1993, "vs": "Timman", "vsFull": "Jan Timman", "place": "Netherlands, Jakarta", "line": "FIDE" },
-      { "year": 1996, "vs": "Kamsky", "vsFull": "Gata Kamsky", "place": "Elista", "line": "FIDE" },
-      { "year": 1998, "vs": "Anand", "vsFull": "Viswanathan Anand", "place": "Groningen, Lausanne", "line": "FIDE" }
-    ]
+      {
+        "year": 1975,
+        "vs": "Fischer",
+        "vsFull": "Bobby Fischer",
+        "place": "Title by forfeit",
+        "forfeit": true
+      },
+      {
+        "year": 1978,
+        "vs": "Korchnoi",
+        "vsFull": "Viktor Korchnoi",
+        "place": "Baguio",
+        "venue": "Baguio"
+      },
+      {
+        "year": 1981,
+        "vs": "Korchnoi",
+        "vsFull": "Viktor Korchnoi",
+        "place": "Merano",
+        "venue": "Merano"
+      },
+      {
+        "year": 1993,
+        "vs": "Timman",
+        "vsFull": "Jan Timman",
+        "place": "Netherlands, Jakarta",
+        "line": "FIDE",
+        "venue": "Neth./Jakarta"
+      },
+      {
+        "year": 1996,
+        "vs": "Kamsky",
+        "vsFull": "Gata Kamsky",
+        "place": "Elista",
+        "line": "FIDE",
+        "venue": "Elista"
+      },
+      {
+        "year": 1998,
+        "vs": "Anand",
+        "vsFull": "Viswanathan Anand",
+        "place": "Groningen, Lausanne",
+        "line": "FIDE",
+        "venue": "Groningen/Lausanne"
+      }
+    ],
+    "quote": {
+      "text": "Chess is everything: art, science and sport.",
+      "source": "Widely attributed"
+    }
   },
   "kasparov": {
     "first": "Garry",
@@ -160,13 +381,55 @@
     "gm": true,
     "elo": 2851,
     "titles": [
-      { "year": 1985, "vs": "Karpov", "vsFull": "Anatoly Karpov", "place": "Moscow" },
-      { "year": 1986, "vs": "Karpov", "vsFull": "Anatoly Karpov", "place": "London, Leningrad" },
-      { "year": 1987, "vs": "Karpov", "vsFull": "Anatoly Karpov", "place": "Seville" },
-      { "year": 1990, "vs": "Karpov", "vsFull": "Anatoly Karpov", "place": "New York, Lyon" },
-      { "year": 1993, "vs": "Short", "vsFull": "Nigel Short", "place": "London", "line": "PCA" },
-      { "year": 1995, "vs": "Anand", "vsFull": "Viswanathan Anand", "place": "New York", "line": "PCA" }
-    ]
+      {
+        "year": 1985,
+        "vs": "Karpov",
+        "vsFull": "Anatoly Karpov",
+        "place": "Moscow",
+        "venue": "Moscow"
+      },
+      {
+        "year": 1986,
+        "vs": "Karpov",
+        "vsFull": "Anatoly Karpov",
+        "place": "London, Leningrad",
+        "venue": "London/Leningrad"
+      },
+      {
+        "year": 1987,
+        "vs": "Karpov",
+        "vsFull": "Anatoly Karpov",
+        "place": "Seville",
+        "venue": "Seville"
+      },
+      {
+        "year": 1990,
+        "vs": "Karpov",
+        "vsFull": "Anatoly Karpov",
+        "place": "New York, Lyon",
+        "venue": "New York/Lyon"
+      },
+      {
+        "year": 1993,
+        "vs": "Short",
+        "vsFull": "Nigel Short",
+        "place": "London",
+        "line": "PCA",
+        "venue": "London"
+      },
+      {
+        "year": 1995,
+        "vs": "Anand",
+        "vsFull": "Viswanathan Anand",
+        "place": "New York",
+        "line": "PCA",
+        "venue": "New York"
+      }
+    ],
+    "quote": {
+      "text": "Chess is mental torture.",
+      "source": "Quoted by Martin Amis, Independent on Sunday (1995)"
+    }
   },
   "kramnik": {
     "first": "Vladimir",
@@ -176,9 +439,30 @@
     "gm": true,
     "elo": 2817,
     "titles": [
-      { "year": 2000, "vs": "Kasparov", "vsFull": "Garry Kasparov", "place": "London", "line": "Classical" },
-      { "year": 2004, "vs": "Leko", "vsFull": "Péter Lékó", "place": "Brissago", "line": "Classical", "drawn": true },
-      { "year": 2006, "vs": "Topalov", "vsFull": "Veselin Topalov", "place": "Elista (reunification)" }
+      {
+        "year": 2000,
+        "vs": "Kasparov",
+        "vsFull": "Garry Kasparov",
+        "place": "London",
+        "line": "Classical",
+        "venue": "London"
+      },
+      {
+        "year": 2004,
+        "vs": "Leko",
+        "vsFull": "Péter Lékó",
+        "place": "Brissago",
+        "line": "Classical",
+        "drawn": true,
+        "venue": "Brissago"
+      },
+      {
+        "year": 2006,
+        "vs": "Topalov",
+        "vsFull": "Veselin Topalov",
+        "place": "Elista (reunification)",
+        "venue": "Elista"
+      }
     ]
   },
   "anand": {
@@ -189,11 +473,43 @@
     "gm": true,
     "elo": 2817,
     "titles": [
-      { "year": 2000, "vs": "Shirov", "vsFull": "Alexei Shirov", "place": "New Delhi, Tehran", "line": "FIDE" },
-      { "year": 2007, "tournament": true, "vs": "Tournament", "vsFull": "Kramnik, Gelfand and five others", "place": "Mexico City" },
-      { "year": 2008, "vs": "Kramnik", "vsFull": "Vladimir Kramnik", "place": "Bonn" },
-      { "year": 2010, "vs": "Topalov", "vsFull": "Veselin Topalov", "place": "Sofia" },
-      { "year": 2012, "vs": "Gelfand", "vsFull": "Boris Gelfand", "place": "Moscow" }
+      {
+        "year": 2000,
+        "vs": "Shirov",
+        "vsFull": "Alexei Shirov",
+        "place": "New Delhi, Tehran",
+        "line": "FIDE",
+        "venue": "New Delhi/Tehran"
+      },
+      {
+        "year": 2007,
+        "tournament": true,
+        "vs": "Tournament",
+        "vsFull": "Kramnik, Gelfand and five others",
+        "place": "Mexico City",
+        "venue": "Mexico City"
+      },
+      {
+        "year": 2008,
+        "vs": "Kramnik",
+        "vsFull": "Vladimir Kramnik",
+        "place": "Bonn",
+        "venue": "Bonn"
+      },
+      {
+        "year": 2010,
+        "vs": "Topalov",
+        "vsFull": "Veselin Topalov",
+        "place": "Sofia",
+        "venue": "Sofia"
+      },
+      {
+        "year": 2012,
+        "vs": "Gelfand",
+        "vsFull": "Boris Gelfand",
+        "place": "Moscow",
+        "venue": "Moscow"
+      }
     ]
   },
   "carlsen": {
@@ -204,12 +520,46 @@
     "gm": true,
     "elo": 2882,
     "titles": [
-      { "year": 2013, "vs": "Anand", "vsFull": "Viswanathan Anand", "place": "Chennai" },
-      { "year": 2014, "vs": "Anand", "vsFull": "Viswanathan Anand", "place": "Sochi" },
-      { "year": 2016, "vs": "Karjakin", "vsFull": "Sergey Karjakin", "place": "New York" },
-      { "year": 2018, "vs": "Caruana", "vsFull": "Fabiano Caruana", "place": "London" },
-      { "year": 2021, "vs": "Nepomniachtchi", "vsFull": "Ian Nepomniachtchi", "place": "Dubai" }
-    ]
+      {
+        "year": 2013,
+        "vs": "Anand",
+        "vsFull": "Viswanathan Anand",
+        "place": "Chennai",
+        "venue": "Chennai"
+      },
+      {
+        "year": 2014,
+        "vs": "Anand",
+        "vsFull": "Viswanathan Anand",
+        "place": "Sochi",
+        "venue": "Sochi"
+      },
+      {
+        "year": 2016,
+        "vs": "Karjakin",
+        "vsFull": "Sergey Karjakin",
+        "place": "New York",
+        "venue": "New York"
+      },
+      {
+        "year": 2018,
+        "vs": "Caruana",
+        "vsFull": "Fabiano Caruana",
+        "place": "London",
+        "venue": "London"
+      },
+      {
+        "year": 2021,
+        "vs": "Nepomniachtchi",
+        "vsFull": "Ian Nepomniachtchi",
+        "place": "Dubai",
+        "venue": "Dubai"
+      }
+    ],
+    "quote": {
+      "text": "I love the game, and I love to compete, but I am not obsessed with the struggle.",
+      "source": "Wikiquote (uncited)"
+    }
   },
   "ding": {
     "first": "",
@@ -220,7 +570,13 @@
     "gm": true,
     "elo": 2816,
     "titles": [
-      { "year": 2023, "vs": "Nepomniachtchi", "vsFull": "Ian Nepomniachtchi", "place": "Astana" }
+      {
+        "year": 2023,
+        "vs": "Nepomniachtchi",
+        "vsFull": "Ian Nepomniachtchi",
+        "place": "Astana",
+        "venue": "Astana"
+      }
     ]
   },
   "gukesh": {
@@ -232,7 +588,13 @@
     "gm": true,
     "elo": 2794,
     "titles": [
-      { "year": 2024, "vs": "Ding", "vsFull": "Ding Liren", "place": "Singapore" }
+      {
+        "year": 2024,
+        "vs": "Ding",
+        "vsFull": "Ding Liren",
+        "place": "Singapore",
+        "venue": "Singapore"
+      }
     ]
   },
   "sindarov": {
@@ -243,7 +605,13 @@
     "gm": true,
     "elo": 2777,
     "titles": [
-      { "year": 2026, "vs": "Gukesh", "vsFull": "Gukesh Dommaraju", "place": "Geneva" }
+      {
+        "year": 2026,
+        "vs": "Gukesh",
+        "vsFull": "Gukesh Dommaraju",
+        "place": "Geneva",
+        "venue": "Geneva"
+      }
     ]
   },
   "khalifman": {
@@ -253,7 +621,14 @@
     "gm": true,
     "elo": 2702,
     "titles": [
-      { "year": 1999, "vs": "Akopian", "vsFull": "Vladimir Akopian", "place": "Las Vegas", "line": "FIDE" }
+      {
+        "year": 1999,
+        "vs": "Akopian",
+        "vsFull": "Vladimir Akopian",
+        "place": "Las Vegas",
+        "line": "FIDE",
+        "venue": "Las Vegas"
+      }
     ]
   },
   "ponomariov": {
@@ -263,7 +638,14 @@
     "gm": true,
     "elo": 2764,
     "titles": [
-      { "year": 2002, "vs": "Ivanchuk", "vsFull": "Vasyl Ivanchuk", "place": "Moscow", "line": "FIDE" }
+      {
+        "year": 2002,
+        "vs": "Ivanchuk",
+        "vsFull": "Vasyl Ivanchuk",
+        "place": "Moscow",
+        "line": "FIDE",
+        "venue": "Moscow"
+      }
     ]
   },
   "kasimdzhanov": {
@@ -273,7 +655,14 @@
     "gm": true,
     "elo": 2715,
     "titles": [
-      { "year": 2004, "vs": "Adams", "vsFull": "Michael Adams", "place": "Tripoli", "line": "FIDE" }
+      {
+        "year": 2004,
+        "vs": "Adams",
+        "vsFull": "Michael Adams",
+        "place": "Tripoli",
+        "line": "FIDE",
+        "venue": "Tripoli"
+      }
     ]
   },
   "topalov": {
@@ -283,7 +672,15 @@
     "gm": true,
     "elo": 2816,
     "titles": [
-      { "year": 2005, "tournament": true, "vs": "Tournament", "vsFull": "Anand, Svidler and five others", "place": "San Luis", "line": "FIDE" }
+      {
+        "year": 2005,
+        "tournament": true,
+        "vs": "Tournament",
+        "vsFull": "Anand, Svidler and five others",
+        "place": "San Luis",
+        "line": "FIDE",
+        "venue": "San Luis"
+      }
     ]
   }
 }

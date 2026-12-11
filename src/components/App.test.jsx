@@ -31,7 +31,7 @@ describe("App", () => {
     expect(cardNames().at(-1)).toBe("Javokhir Sindarov");
   });
 
-  it("shows every title with its year and rival", () => {
+  it("shows every title with its year, rival and venue", () => {
     const { user, search } = setup();
     return user.type(search, "carlsen").then(() => {
       const card = screen.getByRole("article", { name: "Magnus Carlsen" });
@@ -43,11 +43,11 @@ describe("App", () => {
           .getAllByRole("listitem")
           .map((li) => li.textContent),
       ).toEqual([
-        "2013vs Anand",
-        "2014vs Anand",
-        "2016vs Karjakin",
-        "2018vs Caruana",
-        "2021vs Nepomniachtchi",
+        "2013vs AnandChennai",
+        "2014vs AnandSochi",
+        "2016vs KarjakinNew York",
+        "2018vs CaruanaLondon",
+        "2021vs NepomniachtchiDubai",
       ]);
       expect(within(card).getByText("ELO 2882")).toBeInTheDocument();
       expect(within(card).getByText("GM")).toBeInTheDocument();

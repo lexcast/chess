@@ -2,6 +2,7 @@
 
 @theme {
   --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Great Vibes", cursive;
   --font-condensed:
     "Barlow Condensed", "Arial Narrow", ui-sans-serif, sans-serif;
 
