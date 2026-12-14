@@ -16,7 +16,7 @@ const lastSize = (last) =>
       ? "text-[1.75rem]"
       : "text-[2.1rem]";
 
-// Until signature.png exists, the name is set in a script face so the layout shows where it goes.
+// Until signature.webp exists, the name is set in a script face so the layout shows where it goes.
 const Signature = ({ id, name }) => {
   const [missing, setMissing] = useState(false);
   const place = "absolute right-[7%] bottom-[2%] h-[9%] max-w-[55%]";

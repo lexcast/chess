@@ -6,7 +6,7 @@ import champions from "../src/data/champions.json" with { type: "json" };
 
 const root = resolve(import.meta.dirname, "../public/images/champions");
 const missing = Object.keys(champions).flatMap((id) =>
-  ["photo.png", "signature.png"]
+  ["photo.webp", "signature.webp"]
     .filter((file) => !existsSync(resolve(root, id, file)))
     .map((file) => `${id}/${file}`),
 );

@@ -7,6 +7,7 @@ Built on the same base as [f1](https://github.com/lexcast/f1) and
 [football](https://github.com/lexcast/football).
 
 **NOTE: I DO NOT OWN ANY IMAGE ON THIS REPOSITORY**
+Authors and licenses of the freely licensed images are in [CREDITS.md](public/images/champions/CREDITS.md).
 
 ## Stack
 
@@ -25,6 +26,7 @@ Fonts (Barlow, Barlow Condensed) are bundled through Fontsource.
 | `npm run lint`    | ESLint                                          |
 | `npm run format`  | Prettier                                        |
 | `npm run images`  | List the photos and signatures that are missing |
+| `npm run cutout`  | Cut out new photos and signatures               |
 
 ## The card
 
@@ -49,7 +51,8 @@ Fonts (Barlow, Barlow Condensed) are bundled through Fontsource.
 - **Quote:** one short line by the champion under the crown (`quote.text`), with where it comes
   from in `quote.source` (shown on hover). Most come from books, magazines and interviews; a
   few are only widely attributed or uncited on Wikiquote (Tal, Euwe, Carlsen, Karpov), and the
-  source says so. - **Signature:** `signature.png` when it exists; until then the name in a script font marks
+  source says so.
+- **Signature:** `signature.webp` when it exists; until then the name in a script font marks
   the spot.
 - **Back:** country, crown and place in the line ("13th World Champion" or "FIDE World
   Champion"), name, and four figures: titles, the years of the first and last title, peak Elo
@@ -69,9 +72,9 @@ use the **Title** filter to show or hide them.
 Drop the originals in `public/images/champions/<id>/` and run `npm run cutout`:
 
 - `source.jpg` (or `.png`, `.webp`): any photo of the champion. The script removes the
-  background, trims to the person and saves `photo.png` (900×1200, transparent).
+  background, trims to the person and saves `photo.webp` (900×1200, transparent).
 - `signature-source.svg` (or `.png`, `.jpg`): a signature in dark ink on a light background.
-  It becomes `signature.png` with the paper made transparent.
+  It becomes `signature.webp` with the paper made transparent.
 
 The background model comes inside `@imgly/background-removal-node`, so it runs offline.
 `npm run cutout -- carlsen kasparov` does only those ids. Keep the source and credit line of
@@ -82,10 +85,10 @@ each photo (author and licence) in `public/images/champions/CREDITS.md`.
 Photos and signatures go in `public/images/champions/<id>/`, where `<id>` is the key in
 `src/data/champions.json`:
 
-- `photo.png`: cut-out portrait with a **transparent background**, as in f1 and football.
+- `photo.webp`: cut-out portrait with a **transparent background**, as in f1 and football.
   Portrait orientation, roughly 3:4 (about 900×1200 px), head and shoulders, the face in the
   upper half. It sits inside the gold frame and fades out at the bottom.
-- `signature.png`: the signature on a transparent background (it is drawn in light ink).
+- `signature.webp`: the signature on a transparent background (it is drawn in light ink).
 
 Until a photo is there the card shows a silhouette. `npm run images` lists what is missing.
 Ids: steinitz, lasker, capablanca, alekhine, euwe, botvinnik, smyslov, tal, petrosian,

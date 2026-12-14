@@ -1,6 +1,6 @@
 // Turns the source images in public/images/champions/<id>/ into the files the card uses:
-//   source.(jpg|jpeg|png|webp)            -> photo.png      (background removed, 900×1200)
-//   signature-source.(svg|png|jpg|jpeg)   -> signature.png  (ink kept, paper made transparent)
+//   source.(jpg|jpeg|png|webp)            -> photo.webp      (background removed, 900×1200)
+//   signature-source.(svg|png|jpg|jpeg)   -> signature.webp  (ink kept, paper made transparent)
 // Run with: npm run cutout            (every champion)
 //           npm run cutout -- carlsen  (only the ids given)
 // The background model ships inside @imgly/background-removal-node, so nothing is downloaded.
@@ -49,7 +49,7 @@ const cutPhoto = async (src, out) => {
         top: H - fitted.info.height,
       },
     ])
-    .png()
+    .webp({ quality: 85 })
     .toFile(out);
 };
 
@@ -71,7 +71,7 @@ const cutSignature = async (src, out) => {
     raw: { width: info.width, height: info.height, channels: 4 },
   })
     .trim({ threshold: 1 })
-    .png()
+    .webp({ lossless: true })
     .toFile(out);
 };
 
@@ -84,12 +84,12 @@ for (const id of ids) {
   const photo = find(dir, "source", ["jpg", "jpeg", "png", "webp"]);
   const sign = find(dir, "signature-source", ["svg", "png", "jpg", "jpeg"]);
   if (photo) {
-    await cutPhoto(photo, resolve(dir, "photo.png"));
-    console.log(`${id}: photo.png`);
+    await cutPhoto(photo, resolve(dir, "photo.webp"));
+    console.log(`${id}: photo.webp`);
   }
   if (sign) {
-    await cutSignature(sign, resolve(dir, "signature.png"));
-    console.log(`${id}: signature.png`);
+    await cutSignature(sign, resolve(dir, "signature.webp"));
+    console.log(`${id}: signature.webp`);
   }
 }
 console.log(

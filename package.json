@@ -13,6 +13,7 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "images": "node scripts/missing-images.js",
+    "images": "node scripts/missing-images.js",
     "cutout": "node scripts/cutout.mjs"
   },
   "engines": {
